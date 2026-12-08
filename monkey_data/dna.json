@@ -1,8 +1,8 @@
 {
   "generation": 2,
   "parent_id": "8ef8a18ee3f669b3",
-  "dna_hash": "1702349b2215ff22",
-  "mutation_count": 194,
+  "dna_hash": "768dc4c02e45abbd",
+  "mutation_count": 196,
   "birth_timestamp": 751522,
   "traits": {
     "body_color": {
@@ -11,14 +11,14 @@
       "gene_sequence": "c112b52e"
     },
     "face_expression": {
-      "value": "neutral",
+      "value": "curious",
       "rarity": "common",
-      "gene_sequence": "374db983"
+      "gene_sequence": "7d0bf056"
     },
     "accessory": {
-      "value": "wizard_hat",
+      "value": "horns",
       "rarity": "rare",
-      "gene_sequence": "0feb35ef"
+      "gene_sequence": "f9a6847e"
     },
     "pattern": {
       "value": "diamonds",
