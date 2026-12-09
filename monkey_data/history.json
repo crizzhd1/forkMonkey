@@ -6239,6 +6239,22 @@
         "special": "sparkles"
       },
       "story": "Your monkey evolved! Changes: face_expression: neutral \u2192 curious, accessory: wizard_hat \u2192 horns"
+    },
+    {
+      "timestamp": "2026-12-09T10:58:34.256076",
+      "dna_hash": "dda7117ebcf16aa0",
+      "generation": 2,
+      "mutation_count": 198,
+      "rarity_score": 41.66666666666667,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "curious",
+        "accessory": "horns",
+        "pattern": "diamonds",
+        "background": "aurora",
+        "special": "shadow"
+      },
+      "story": "Your monkey evolved! Changes: special: sparkles \u2192 shadow"
     }
   ]
 }
