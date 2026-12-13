@@ -6303,6 +6303,22 @@
         "special": "shadow"
       },
       "story": "Your monkey evolved! Changes: body_color: rainbow \u2192 crystal"
+    },
+    {
+      "timestamp": "2026-12-13T13:03:38.793757",
+      "dna_hash": "d44be4a8dc732922",
+      "generation": 2,
+      "mutation_count": 199,
+      "rarity_score": 41.66666666666667,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "curious",
+        "accessory": "horns",
+        "pattern": "diamonds",
+        "background": "aurora",
+        "special": "shadow"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
