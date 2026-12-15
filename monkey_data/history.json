@@ -6335,6 +6335,22 @@
         "special": "shadow"
       },
       "story": "Your monkey evolved! Changes: background: aurora \u2192 space"
+    },
+    {
+      "timestamp": "2026-12-15T19:21:06.352861",
+      "dna_hash": "b6214b8ff5d403c2",
+      "generation": 2,
+      "mutation_count": 204,
+      "rarity_score": 45.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "hearts",
+        "background": "heaven",
+        "special": "shadow"
+      },
+      "story": "Your monkey evolved! Changes: face_expression: curious \u2192 neutral, accessory: horns \u2192 sunglasses, pattern: diamonds \u2192 hearts, background: space \u2192 heaven"
     }
   ]
 }
