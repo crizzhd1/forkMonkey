@@ -6383,6 +6383,22 @@
         "special": "shadow"
       },
       "story": "Your monkey evolved! Changes: special: glow \u2192 shadow"
+    },
+    {
+      "timestamp": "2026-12-18T04:58:55.006772",
+      "dna_hash": "3dbbe0ec65062977",
+      "generation": 2,
+      "mutation_count": 207,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "hearts",
+        "background": "heaven",
+        "special": "particles"
+      },
+      "story": "Your monkey evolved! Changes: special: shadow \u2192 particles"
     }
   ]
 }
