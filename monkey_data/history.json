@@ -6415,6 +6415,22 @@
         "special": "aura"
       },
       "story": "Your monkey evolved! Changes: special: particles \u2192 aura"
+    },
+    {
+      "timestamp": "2026-12-20T04:41:34.818182",
+      "dna_hash": "506c089b843f4960",
+      "generation": 2,
+      "mutation_count": 209,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "hearts",
+        "background": "heaven",
+        "special": "aura"
+      },
+      "story": "Your monkey evolved! Changes: body_color: crystal \u2192 rainbow"
     }
   ]
 }
