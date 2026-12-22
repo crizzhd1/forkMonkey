@@ -6447,6 +6447,22 @@
         "special": "aura"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-22T06:27:58.162084",
+      "dna_hash": "76364347f9c16171",
+      "generation": 2,
+      "mutation_count": 210,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "neutral",
+        "accessory": "sunglasses",
+        "pattern": "diamonds",
+        "background": "heaven",
+        "special": "aura"
+      },
+      "story": "Your monkey evolved! Changes: pattern: hearts \u2192 diamonds"
     }
   ]
 }
