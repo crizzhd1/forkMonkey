@@ -6591,6 +6591,22 @@
         "special": "sparkles"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-31T05:58:03.301479",
+      "dna_hash": "1ab894977be81c09",
+      "generation": 2,
+      "mutation_count": 213,
+      "rarity_score": 45.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "sleepy",
+        "accessory": "sunglasses",
+        "pattern": "diamonds",
+        "background": "heaven",
+        "special": "sparkles"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
